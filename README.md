@@ -2,7 +2,7 @@
 
 <img src="assets/logo.svg" alt="Pageree" width="64" height="64">
 
-Build and run landing pages from Cursor. Pageree connects your agent to hosted previews, publishing, lead capture, and page analytics through a remote MCP server.
+Create and publish pages, forms, quizzes, presentations, demos and courses from Cursor. Pageree connects your agent to private previews, publishing, form delivery, voice-over and music for demos and courses, and analytics through a remote MCP server.
 
 This repository contains the Cursor plugin configuration. Pageree hosts the service; there is no local server or dependency installation.
 
@@ -62,6 +62,10 @@ You should see your connected account and its pages. An empty page list is expec
 **Create a preview**
 
 > Use Pageree to create a landing page for my product. First ask me about the product, audience, and desired action. Save a draft and show me the preview before publishing.
+
+**Make a demo**
+
+> Use Pageree to make a short narrated demo of this app from the screenshots at my link, ending with a link to sign up. Show me the preview before publishing.
 
 **Publish an approved draft**
 
