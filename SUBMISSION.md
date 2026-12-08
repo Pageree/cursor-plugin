@@ -10,19 +10,19 @@
 - **Support:** support@pageree.com
 - **Logo:** `assets/logo.svg`
 - **Logotype URL:** https://raw.githubusercontent.com/Pageree/cursor-plugin/main/assets/logo.svg
-- **Category:** MCP / landing pages (choose the closest available category)
+- **Category:** MCP / publishing (choose the closest available category)
 
 ### Short description
 
-Build, preview, publish, and improve landing pages with hosting, lead capture, and analytics through Pageree.
+Create and publish pages, forms, quizzes, presentations, demos and courses from Cursor, with hosting, form delivery and analytics through Pageree.
 
 ### Full description
 
-Pageree gives Cursor the tools to take a landing page from an idea to a hosted page and improve it using real traffic data. Create a draft, review its preview, publish to a live URL, capture leads, and inspect page analytics from the same conversation.
+Pageree gives Cursor the tools to take a page, a form, a deck, a narrated demo or a short course from an idea to a live URL, and improve it from real traffic data. Create a draft, review its private preview, publish it, have each form submission delivered to an email address or a webhook, and read analytics by section, scene or lesson from the same conversation. Demos and courses get a voice-over in any of 91 languages and music from Pageree's own library.
 
 The plugin connects to Pageree's hosted MCP server. Sign in with your Pageree account using OAuth; no local server or API key setup is required. Page-building guidance is delivered by the service alongside its tools.
 
-Start with: "Use Pageree to create a landing page for my product. Ask me about the product and audience, then show me a draft before publishing."
+Start with: "Use Pageree to create a page for my product. Ask me about the product and audience, then show me a draft before publishing."
 
 ## Release checks
 
